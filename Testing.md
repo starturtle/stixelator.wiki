@@ -22,15 +22,15 @@ This page contains research related to testing.
 
 ## Search Results
 
-- [CppUTest](http://cpputest.github.io/) 
-- [sTest](https://github.com/greg-white/sTest)
-- [Rexo](https://github.com/christophercrouzet/rexo)
-- [lest](https://github.com/martinmoene/lest)
-- [gtest](https://github.com/google/googletest)
-- [doctest](https://github.com/onqtam/doctest)
-- [CppTest-lite](https://github.com/doe300/cpptest-lite)
-- [Criterion](https://github.com/Snaipe/Criterion/)
+- [gtest](https://github.com/google/googletest) (CMakeLists)
+- [doctest](https://github.com/onqtam/doctest) (CMakelists, built into production code)
 
-All of the above are licensed under MIT or equivalent, and have CMakeLists or are header-only. 
+All of the above are licensed under MIT or equivalent. The alternatives were removed if
+
+- The repo reported that master branch wouldn't build
+- they wouldn't support C++14 or later
+- There were apparent quality issues in the code
+
+After research, doctest seems to be the less difficult one to integrate. Therefore would opt for that, although it breaks the requirement of separate test and production code.
 
 The first version of this page was created during [issue #8](https://github.com/starturtle/one-bit/issues/8).
