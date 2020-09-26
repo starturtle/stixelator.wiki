@@ -1,0 +1,2 @@
+# How to integrate the selected test environment with the code?
+_Once a test env is selected, and once it's clarified if test integration will be done by submodule, Marketplace action or other, it should be easier to answer this_
