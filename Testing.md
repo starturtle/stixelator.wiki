@@ -31,6 +31,6 @@ This page contains research related to testing.
 - [CppTest-lite](https://github.com/doe300/cpptest-lite)
 - [Criterion](https://github.com/Snaipe/Criterion/)
 
-All of the above are licensed under MIT or equivalent. 
+All of the above are licensed under MIT or equivalent, and have CMakeLists or are header-only. 
 
 The first version of this page was created during [issue #8](https://github.com/starturtle/one-bit/issues/8).
