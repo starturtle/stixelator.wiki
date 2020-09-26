@@ -1,0 +1,1 @@
+Currently, the program may contain optional dependency creation for CEGUI, but doesn't actually provide any implementation in CEGUI. Therefore, there hasn't been much research yet.
